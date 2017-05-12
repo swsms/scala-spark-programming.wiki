@@ -1,8 +1,8 @@
 # Programming with Apache Spark and Scala
 
 Based on:
-* Big Data Analysis with Scala and Spark
-https://www.coursera.org/learn/scala-spark-big-data/home/welcome
+* Big Data Analysis with Scala and Spark (https://www.coursera.org/learn/scala-spark-big-data/home/welcome)
+* Hadoop course (https://stepik.org/course/Hadoop-Система-для-обработки-больших-объемов-данных-150/syllabus)
 
 ## What is Apache Spark
 
