@@ -27,6 +27,7 @@ Based on:
 * a distributed collection with API similar to List in Scala
 * distributed data parallelism model
 * immutable
+* partitioned over a cluster of nodes
 
 ## Operators in Spark
 * **transformations** are always lazy and returns new RDD
