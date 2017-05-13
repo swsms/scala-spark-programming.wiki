@@ -8,6 +8,10 @@ Based on:
 
 **Apache Spark** is an open-source cluster-computing framework originally developed at the University of California, Berkley's AMPLab. The Spark codebase was later donated to the Apache Software Foundation, which has maintained it since. Spark provides an interface for programming entire clusters with implicit _data parallelism_ and _fault-tolerance_.
 
+Distribution introduces important concerns beyond what we had to worry about about when dealing with parallelism in the shared memory case:
+* partial failure: crash of a subset of machines
+* latency (memory latency << disk latency << network latency)
+
 ## Main features of Apache Spark
 
 * iterations and interactive analytics
