@@ -75,6 +75,8 @@ Some actions:
 * lookup(k: K)
 * save(path: String)
 
+Spark analyzes and optimizes a chain of operations before executing it.
+
 **Example: Word Count**
 
 ``val rdd = spark.textFile("hdfs://...")``
