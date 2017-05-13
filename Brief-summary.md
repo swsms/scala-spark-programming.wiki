@@ -40,8 +40,8 @@ Some transformations:
 * union()
 * join()
 * cogroup()
-* crossProduct
-* sort
+* crossProduct()
+* sort()
 
 Some actions:
 * count()
@@ -49,4 +49,3 @@ Some actions:
 * reduce(f: (T, T) => T)
 * lookup(k: K)
 * save(path: String)
-
