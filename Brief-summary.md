@@ -24,6 +24,7 @@ Based on:
 
 ## Resilient Distributed Dataset (RDD)
 
+* distributed data parallelism model
 * a distributed collection with API similar to List in Scala
 * immutable
 
