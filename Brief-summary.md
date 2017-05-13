@@ -26,3 +26,27 @@ Based on:
 
 * a distributed collection with API similar to List in Scala
 * immutable
+
+## Operators in Spark
+* **transformations** are always lazy and returns new RDD
+* **actions** are eager and returns a value or make side-effect
+
+Some transformations:
+* map(f: T => U)
+* filter(f: T => Bool)
+* flatMap(f: T => Seq[U])
+* groupByKey()
+* reduceByKey(f: (V, V) => V)
+* union()
+* join()
+* cogroup()
+* crossProduct
+* sort
+
+Some actions:
+* count()
+* collect()
+* reduce(f: (T, T) => T)
+* lookup(k: K)
+* save(path: String)
+
