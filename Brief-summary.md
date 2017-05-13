@@ -36,6 +36,8 @@ Distribution introduces important concerns beyond what we had to worry about abo
 
 ## Resilient Distributed Dataset (RDD)
 
+RDDs seem a lot like immutable sequential or parallel Scala collections.
+
 * a distributed collection with API similar to List in Scala
 * distributed data parallelism model
 * immutable
