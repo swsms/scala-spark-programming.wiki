@@ -45,7 +45,7 @@ RDDs seem a lot like immutable sequential or parallel Scala collections.
 
 ways for creating RDD:
 * transforming an existing RDD
-* from a **SparkContext**
+* from a **SparkContext****(parallelize, textFile)**
 
 ## Operators in Spark
 * **transformations** are always lazy and returns new RDD
