@@ -47,14 +47,17 @@ ways for creating RDD:
 * transforming an existing RDD
 * from a **SparkContext (parallelize, textFile)**
 
-## Operators in Spark
-* **transformations** are always lazy and returns new RDD
-* **actions** are eager and returns a value or make side-effect
+## Operations in Spark
+* **transformations** are always _lazy_ and returns new RDD
+* **actions** are _eager_ and returns a value or make side-effect
+
+Laziness/eagerness allows to limit network communication.
 
 Some transformations:
-* map(f: T => U)
-* filter(f: T => Bool)
-* flatMap(f: T => Seq[U])
+* map[U](f: T => U): RDD[U]
+* flatMap[U](f: T => Seq[U]): RDD[U]
+* filter(p: T => Bool): RDD[T]
+* distinct(): RDD[T]
 * groupByKey()
 * reduceByKey(f: (V, V) => V)
 * union()
@@ -64,9 +67,11 @@ Some transformations:
 * sort()
 
 Some actions:
-* count()
-* collect()
-* reduce(f: (T, T) => T)
+* count(): Long
+* collect(): Array[T]
+* take(num: Int): Array[T]
+* reduce(op: (T, T) => T): T
+* foreach(f: T => Unit): Unit
 * lookup(k: K)
 * save(path: String)
 
