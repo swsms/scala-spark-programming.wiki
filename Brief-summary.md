@@ -28,6 +28,12 @@ Distribution introduces important concerns beyond what we had to worry about abo
 * a lot of interactions with filesystem (HDFS in case of Hadoop) and network
 * only map and reduce operations
 
+## Key ideas of Apache Spark
+
+* keep all data immutable and in-memory
+* all operations on data are just functional transformations
+* fault tolerance is achieved by replaying functional transformations over original dataset
+
 ## Resilient Distributed Dataset (RDD)
 
 * a distributed collection with API similar to List in Scala
