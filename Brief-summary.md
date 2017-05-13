@@ -14,6 +14,12 @@ Distribution introduces important concerns beyond what we had to worry about abo
 * partial failure: crash of a subset of machines
 * latency (memory latency << disk latency << network latency)
 
+## Key ideas of Apache Spark
+
+* keep all data immutable and in-memory
+* all operations on data are just functional transformations
+* fault tolerance is achieved by replaying functional transformations over original dataset
+
 ## Main features of Apache Spark
 
 * iterations and interactive analytics
@@ -27,12 +33,6 @@ Distribution introduces important concerns beyond what we had to worry about abo
 
 * a lot of interactions with filesystem (HDFS in case of Hadoop) and network
 * only map and reduce operations
-
-## Key ideas of Apache Spark
-
-* keep all data immutable and in-memory
-* all operations on data are just functional transformations
-* fault tolerance is achieved by replaying functional transformations over original dataset
 
 ## Resilient Distributed Dataset (RDD)
 
