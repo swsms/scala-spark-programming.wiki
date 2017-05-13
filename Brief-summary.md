@@ -68,5 +68,5 @@ Some actions:
 
 Example: Word Count
 
-``val rdd = spark.textFile("hdfs://...")
-``val count = rdd.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey(_+_)
+``val rdd = spark.textFile("hdfs://...")``
+``val count = rdd.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey(_+_)``
