@@ -43,6 +43,10 @@ RDDs seem a lot like immutable sequential or parallel Scala collections.
 * immutable
 * partitioned over a cluster of nodes
 
+ways for creating RDD:
+* transforming an existing RDD
+* from a SparkContext
+
 ## Operators in Spark
 * **transformations** are always lazy and returns new RDD
 * **actions** are eager and returns a value or make side-effect
@@ -66,7 +70,7 @@ Some actions:
 * lookup(k: K)
 * save(path: String)
 
-Example: Word Count
+**Example: Word Count**
 
 ``val rdd = spark.textFile("hdfs://...")``
 
