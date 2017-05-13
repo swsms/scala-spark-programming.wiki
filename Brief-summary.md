@@ -13,7 +13,7 @@ Based on:
 * iterations and interactive analytics
 * processing different types of data (text, graphs, databases)
 * batch and stream processing
-* 80+ high-level functions for data processing (including map and reduce)
+* 80+ high-level functions for data processing (including map and reduce), i.e. rich API
 * in-memory data processing and sharing
 * a program is a directed acyclic graph (DAG)
 
