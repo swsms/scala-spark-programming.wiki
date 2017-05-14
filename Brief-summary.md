@@ -94,3 +94,9 @@ Work anywhere:
 - Hadoop, Mesos, standalong, in cloud
 - access to data from different sources: HDFS, Cassandra, HBase, ...
 
+Design:
+- driver starts workers
+- workers process data
+- driver sends tasks to workers and receives results
+
+Lineage is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
