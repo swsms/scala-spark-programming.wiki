@@ -81,3 +81,16 @@ Spark analyzes and optimizes a chain of operations before executing it.
 There is two types of shared variables:
 - **broadcast variables:** read-only, caching on each node one times
 - **accumulators:** write-only
+
+## Apache Spark Framework
+
+Main features:
+- _lightning-fast cluster computing!_
+- easy to use (because of rich high-level API)
+- API for Java, Scala, Python, R
+- additional libraries: SparkSQL, Mlib, GraphX, Spark Streaming
+
+Work anywhere:
+- Hadoop, Mesos, standalong, in cloud
+- access to data from different sources: HDFS, Cassandra, HBase, ...
+
