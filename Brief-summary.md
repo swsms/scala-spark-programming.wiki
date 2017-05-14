@@ -43,6 +43,7 @@ RDDs seem a lot like immutable sequential or parallel Scala collections.
 * distributed data parallelism model
 * immutable
 * partitioned over a cluster of nodes
+* by default, RDD are recomputed each time you run an action on them
 
 ways for creating RDD:
 * transforming an existing RDD
@@ -120,4 +121,5 @@ There is two types of shared variables:
 ### Memory management
 
 - least recently used (LRU)
+- Spark allows you to control what is chached in memory
 - options for storing RDD: disk storage, memory storage (deserialized and serialized)
