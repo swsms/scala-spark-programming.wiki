@@ -77,8 +77,7 @@ Some actions:
 
 Spark analyzes and optimizes a chain of operations before executing it.
 
-**Example: Word Count**
-
-``val rdd = spark.textFile("hdfs://...")``
-
-``val count = rdd.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey(_+_)``
+## Shared variables
+There is two types of shared variables:
+- broadcast variables: read-only, caching on each node one times
+- accumulators: write-only
