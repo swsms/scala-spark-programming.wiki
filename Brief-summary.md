@@ -53,18 +53,20 @@ ways for creating RDD:
 
 Laziness/eagerness allows to limit network communication.
 
-Some transformations:
+Some transformations on one RDD:
 * map[U](f: T => U): RDD[U]
 * flatMap[U](f: T => Seq[U]): RDD[U]
 * filter(p: T => Bool): RDD[T]
 * distinct(): RDD[T]
 * groupByKey()
 * reduceByKey(f: (V, V) => V)
-* union()
-* join()
-* cogroup()
-* crossProduct()
-* sort()
+* sort(): RDD[T]
+
+Transformations of two RDDs:
+* union(other: RDD[T]): RDD[T]
+* intersection(other: RDD[T]): RDD[T]
+* subtract(other: RDD[T]): RDD[T]
+* cartesian[U](other: RDD[U]): RDD[(T, U)]
 
 Some actions:
 * count(): Long
