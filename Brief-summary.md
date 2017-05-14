@@ -104,6 +104,7 @@ There is two types of shared variables:
 - easy to use (because of rich high-level API)
 - API for Java, Scala, Python, R
 - additional libraries: SparkSQL, Mlib, GraphX, Spark Streaming
+- Master-Workers topology
 
 ### It works anywhere
 
@@ -112,9 +113,13 @@ There is two types of shared variables:
 
 ### Program Design:
 
-- driver starts workers
-- workers process data
-- driver sends tasks to workers and receives results
+- **driver program** is a master node
+- **driver program** has a **SparkContext**, you write a program for this node
+- **driver program** starts **workers**
+- **workers** process data
+- **driver** sends tasks to **workers** and receives results
+- **driver** and **workers** communicate via **cluster manager**
+- **cluster manager** allocates resources across cluster, manages scheduling, e.g. YARN/Mesos
 
 **Lineage** is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
 
