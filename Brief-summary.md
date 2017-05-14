@@ -100,3 +100,8 @@ Design:
 - driver sends tasks to workers and receives results
 
 Lineage is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
+
+## Memory management
+
+- least recently used (LRU)
+- options for storing RDD: disk storage, memory storage (deserialized and serialized)
