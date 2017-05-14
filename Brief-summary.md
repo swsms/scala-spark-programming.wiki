@@ -58,7 +58,7 @@ Laziness/eagerness allows to limit network communication.
 
 * map[U](f: T => U): RDD[U]
 * flatMap[U](f: T => Seq[U]): RDD[U]
-* filter(p: T => Bool): RDD[T]
+* filter(p: T => Boolean): RDD[T]
 * distinct(): RDD[T]
 * groupByKey()
 * reduceByKey(f: (V, V) => V)
@@ -71,7 +71,7 @@ Laziness/eagerness allows to limit network communication.
 * subtract(other: RDD[T]): RDD[T]
 * cartesian[U](other: RDD[U]): RDD[(T, U)]
 
-### Some actions
+### The most common actions
 
 * count(): Long
 * collect(): Array[T]
@@ -80,6 +80,13 @@ Laziness/eagerness allows to limit network communication.
 * foreach(f: T => Unit): Unit
 * lookup(k: K)
 * save(path: String)
+
+### Other useful RDD Actions
+
+* takeSample(withRepl: Boolean, num: Int): Array[T]
+* takeOrdered(num: Int)(implicit ord: Ordering[T]): Array[T]
+* saveAsTextFile(path: String): Unit
+* saveAsSequenceFile(path: String): Unit
 
 Spark analyzes and optimizes a chain of operations before executing it.
 
