@@ -11,8 +11,8 @@ Based on:
 ## Distribution computing
 
 Distribution introduces important concerns beyond what we had to worry about about when dealing with parallelism in the shared memory case:
-* partial failure: crash of a subset of machines
-* latency (memory latency << disk latency << network latency)
+* **partial failure:** crash of a subset of machines
+* **latency** (memory latency << disk latency << network latency)
 
 ## Key ideas of Apache Spark
 
@@ -79,5 +79,5 @@ Spark analyzes and optimizes a chain of operations before executing it.
 
 ## Shared variables
 There is two types of shared variables:
-- broadcast variables: read-only, caching on each node one times
-- accumulators: write-only
+- **broadcast variables:** read-only, caching on each node one times
+- **accumulators:** write-only
