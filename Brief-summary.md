@@ -97,24 +97,27 @@ There is two types of shared variables:
 
 ## Apache Spark Engine
 
-Main features:
+### Main features
+
 - _lightning-fast cluster computing!_
 - easy to use (because of rich high-level API)
 - API for Java, Scala, Python, R
 - additional libraries: SparkSQL, Mlib, GraphX, Spark Streaming
 
-Work anywhere:
+### It works anywhere
+
 - Hadoop, Mesos, standalone, in cloud
 - access to data from different sources: HDFS, Cassandra, HBase, ...
 
-Design:
+### Program Design:
+
 - driver starts workers
 - workers process data
 - driver sends tasks to workers and receives results
 
-Lineage is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
+**Lineage** is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
 
-## Memory management
+### Memory management
 
 - least recently used (LRU)
 - options for storing RDD: disk storage, memory storage (deserialized and serialized)
