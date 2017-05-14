@@ -82,7 +82,7 @@ There is two types of shared variables:
 - **broadcast variables:** read-only, caching on each node one times
 - **accumulators:** write-only
 
-## Apache Spark Framework
+## Apache Spark Framework design and features
 
 Main features:
 - _lightning-fast cluster computing!_
