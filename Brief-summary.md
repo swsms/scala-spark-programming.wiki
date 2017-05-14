@@ -126,15 +126,14 @@ There is two types of shared variables:
 
 ### Ways to configure persisting
 
-* in memory as regular Java objects
-* on disk as regular Java objects
-* in memory as serialized Java objects (more compact)
-* on disk as serialized Java objects (more compact)
-* both in memory and on disk
+- in memory as regular Java objects
+- on disk as regular Java objects
+- in memory as serialized Java objects (more compact)
+- on disk as serialized Java objects (more compact)
+- both in memory and on disk
 
 To tell Spark to cache an RDD in memory, call **persist()** or **cache()** on it.
 
-**cache()** uses the default storage level which is in memory as regular Java objects
-
-**persist()** allows to pass the storage level you'd like as a parameter
+- **cache()** uses the default storage level which is in memory as regular Java objects
+- **persist()** allows to pass the storage level you'd like as a parameter
 
