@@ -54,6 +54,7 @@ ways for creating RDD:
 * **actions** are _eager_ and returns a value or make side-effect
 
 Laziness/eagerness allows to limit network communication.
+**Lineage** is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
 
 ### Some transformations on one RDD
 
@@ -120,8 +121,6 @@ There is two types of shared variables:
 - **driver** sends tasks to **workers** and receives results
 - **driver** and **workers** communicate via **cluster manager**
 - **cluster manager** allocates resources across cluster, manages scheduling, e.g. YARN/Mesos
-
-**Lineage** is a chain of transformations: RDD1 => RDD2 => ... => RDDn.
 
 ### Memory management
 
