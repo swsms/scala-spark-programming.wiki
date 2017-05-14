@@ -91,7 +91,7 @@ Main features:
 - additional libraries: SparkSQL, Mlib, GraphX, Spark Streaming
 
 Work anywhere:
-- Hadoop, Mesos, standalong, in cloud
+- Hadoop, Mesos, standalone, in cloud
 - access to data from different sources: HDFS, Cassandra, HBase, ...
 
 Design:
