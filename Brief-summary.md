@@ -3,6 +3,7 @@
 Based on:
 * Big Data Analysis with Scala and Spark (https://www.coursera.org/learn/scala-spark-big-data/home/welcome)
 * Hadoop course (https://stepik.org/course/Hadoop-Система-для-обработки-больших-объемов-данных-150/syllabus)
+* Spark Programming Guide (http://spark.apache.org/docs/latest/programming-guide.html)
 
 ## What is Apache Spark
 
