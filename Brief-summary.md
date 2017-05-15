@@ -147,3 +147,7 @@ To tell Spark to cache an RDD in memory, call **persist()** or **cache()** on it
 - **Apache Spark:** fold, reduce, aggregate
 
 Operations foldLeft/foldRight are not parallelizable.
+
+## Distributed key-value pairs
+
+In the world of large scale data processing and distributed computing it's actually more common to operate on data in the form of key-value pairs.
