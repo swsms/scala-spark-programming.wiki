@@ -143,8 +143,7 @@ To tell Spark to cache an RDD in memory, call **persist()** or **cache()** on it
 
 ## Reduction operations
 
-- Scala collections
--- fold
--- foldLeft/foldRight
--- reduce
--- aggregate
+- **Scala collections:** fold, foldLeft/foldRight, reduce, aggregate
+- **Apache Spark:** fold, reduce, aggregate
+
+Operations foldLeft/foldRight are not parallelizable.
