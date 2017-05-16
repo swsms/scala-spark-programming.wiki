@@ -156,7 +156,9 @@ In Spark, distributed K-V pairs are **Pair RDDs**.
 
 Pair RDDs allows you to act on each key in parallel or regroup data across the network.
 
-### Some of the most important methods for pair RDDs
+### Some of the most important operations for pair RDDs
 - groupByKey(): RDD[(K, Iterable[V])]
 - reduceByKey(f: (V, V) => V): RDD[(K, V)]
+- mapValues[U](f: V => U): RDD[(K, U)] 
 - join[W](other: RDD[(K, W)]): RDD[(K, (V, W))]
+- countByKey(): Map[K, Long]
