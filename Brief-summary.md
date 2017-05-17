@@ -166,7 +166,7 @@ Pair RDDs allows you to act on each key in parallel or regroup data across the n
 
 ### Join operations
 The most commonly used operations on Pair RDDs.
-- join - inner join
-- leftOuterJoin/rightOuterJoin - outer joins
+- **join** - inner join
+- **leftOuterJoin/rightOuterJoin** - outer joins
 
 The key difference between inner and outer joins is what happens to the keys when both RDDs doesn't contains the same key.
