@@ -161,6 +161,8 @@ Pair RDDs allows you to act on each key in parallel or regroup data across the n
 - reduceByKey(f: (V, V) => V): RDD[(K, V)]
 - mapValues[U](f: V => U): RDD[(K, U)] 
 - join[W](other: RDD[(K, W)]): RDD[(K, (V, W))]
+- leftOuterJoin[W](other: RDD[(K, W)]): RDD[(K, (Optional[V], W))]
+- rightOuterJoin[W](other: RDD[(K, W)]): RDD[(K, (V, Optional[W]))]
 - keys(): RDD[K]
 - countByKey(): Map[K, Long]
 
