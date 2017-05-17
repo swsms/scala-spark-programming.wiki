@@ -161,6 +161,12 @@ Pair RDDs allows you to act on each key in parallel or regroup data across the n
 - reduceByKey(f: (V, V) => V): RDD[(K, V)]
 - mapValues[U](f: V => U): RDD[(K, U)] 
 - join[W](other: RDD[(K, W)]): RDD[(K, (V, W))]
-- leftOuterJoin/rightOuterJoin
 - keys(): RDD[K]
 - countByKey(): Map[K, Long]
+
+### Join operations
+The most commonly used operations on Pair RDDs.
+- join - inner join
+- leftOuterJoin/rightOuterJoin - outer joins
+
+The key difference between inner and outer joins is what happens to the keys when both RDDs doesn't contains the same key.
