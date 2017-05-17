@@ -170,3 +170,5 @@ The most commonly used operations on Pair RDDs.
 - **leftOuterJoin/rightOuterJoin** - outer joins
 
 The key difference between inner and outer joins is what happens to the keys when both RDDs doesn't contains the same key.
+
+Innter join returns a new RDD containing combined pairs whose keys are present in both RDDs.
