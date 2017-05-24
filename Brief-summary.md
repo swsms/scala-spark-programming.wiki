@@ -208,5 +208,4 @@ Grouping all K-V pairs with the same key requires collecting all K-V pairs with 
 
 **Important:** the result of partitionBy should be persisted. Otherwise, the partitioning is repeatedly applied each time the partitioned RDD is used. 
 
-By default, when using **sortByKey** a **RangePartitioner** is used.
-The default partitioner when using **groupByKey** is a **HashPartitioner**.
+By default, when using **sortByKey** a **RangePartitioner** is used. The default partitioner when using **groupByKey** is a **HashPartitioner**.
