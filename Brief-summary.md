@@ -195,10 +195,11 @@ Grouping all K-V pairs with the same key requires collecting all K-V pairs with 
 - each node in the machine contains one or more partitions
 - the number of partitions to use is configurable
 - by default, the number of partitions is equals to the total number of cores on all executor nodes
+- customizing a partitioning is only possible on Pair RDDs.
 
 ### Kinds of partitioning in Spark
 
 - hash partitioning
 - range partitioning
 
-Customizing a partitioning is only possible on Pair RDDs.
+
