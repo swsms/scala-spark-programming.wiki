@@ -176,3 +176,11 @@ The key difference between inner and outer joins is what happens to the keys whe
 **Innter join** returns a new RDD containing combined pairs whose keys are present in both RDDs.
 
 **Outer joins** return a new RDD containing combined pairs whose keys doesn't have to be present in both input RDDs.
+
+## Shuffling
+
+**Shuffling** - moving data from one node to another. It spent a lot of time.
+
+In general, **ReduceByKey** takes less time than **GroupByKey** because in the first case the shuffling is optimized.
+
+By default, Spark uses hash partitioning to determine which K-V pair should be sent to which machine.
