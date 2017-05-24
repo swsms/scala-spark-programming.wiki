@@ -202,4 +202,8 @@ Grouping all K-V pairs with the same key requires collecting all K-V pairs with 
 - hash partitioning
 - range partitioning
 
+### There are two ways to create RDDs with specific partitionings:
+- call **partitionBy** on an RDD, providing an explicit **Partitioner**
+- using transformation that returns RDDs with specific partitioners
 
+**Important:** the result of partitionBy should be persisted. Otherwise, the partitioning is repeatedly applied each time the partitioned RDD is used. 
