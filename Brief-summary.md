@@ -188,3 +188,17 @@ By default, Spark uses **hash partitioning** to determine which K-V pair should 
 ## Partitioning
 
 Grouping all K-V pairs with the same key requires collecting all K-V pairs with the same key on the same node.
+
+### The data within an RDD is split into several **partitions**:
+
+- tuples in the same partition are always in the same node
+- each node in the machine contains one or more partitions
+- the number of partitions to use is configurable
+- by default, the number of partitions is equals to the total number of cores on all executor nodes
+
+### Kinds of partitioning in Spark
+
+- hash partitioning
+- range partitioning
+
+Customizing a partitioning is only possible on Pair RDDs.
