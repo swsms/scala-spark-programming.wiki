@@ -224,3 +224,5 @@ Operations on Pair RDDs that hold to (and propagate) a partitioner.
 - mapValues (if parent has a partitioner)
 - flatMapValues (if parent has a partitioner)
 - filter (if parent has a partitioner)
+
+All other operations will produce a result without a partitioner.
