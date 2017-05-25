@@ -226,3 +226,7 @@ Operations on Pair RDDs that hold to (and propagate) a partitioner.
 - filter (if parent has a partitioner)
 
 All other operations will produce a result without a partitioner (including map and flatMap).
+
+### Optimizing with partitioners
+
+Partitioning can bring substantial performance gains, especially in the face of shuffles.
