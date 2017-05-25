@@ -242,3 +242,8 @@ Operations that might cause a shuffle:
 - intersection
 - repartition
 - coalesce
+
+### Two examples
+
+- **reduceByKey** running on a pre-partitioned RDD will cause the values to be computed locally, requiring only the final reduced value has to be sent from the worker to the driver
+- **join** called on two pre-partitioned RDDs with the same partitioner and cached on the same node will cause the operation will be computed locally, with no shuffling across the network
