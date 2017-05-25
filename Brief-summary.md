@@ -232,3 +232,13 @@ All other operations will produce a result without a partitioner (including map 
 Partitioning can bring substantial performance gains, especially in the face of shuffles.
 
 A shuffle will occur when the resulting RDD depends on other elements from the same RDD or another RDD.
+
+Operations that might cause a shuffle:
+- cogroup
+- groupWith
+- join, leftOuterJoin, rightOuterJoin
+- groupByKey, reduceByKey, combineBykey
+- distinct
+- intersection
+- repartition
+- coalesce
