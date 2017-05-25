@@ -247,3 +247,5 @@ Operations that might cause a shuffle:
 
 - **reduceByKey** running on a pre-partitioned RDD will cause the values to be computed locally, requiring only the final reduced value has to be sent from the worker to the driver
 - **join** called on two pre-partitioned RDDs with the same partitioner and cached on the same node will cause the operation will be computed locally, with no shuffling across the network
+
+**Conclusion:** how your data is organized on the cluster, and what operations you're doing with it matters!
