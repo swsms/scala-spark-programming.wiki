@@ -249,3 +249,15 @@ Operations that might cause a shuffle:
 - **join** called on two pre-partitioned RDDs with the same partitioner and cached on the same node will cause the operation will be computed locally, with no shuffling across the network
 
 **Conclusion:** how your data is organized on the cluster, and what operations you're doing with it matters!
+
+## Lineage
+
+Computations on RDD are represented as lineage graph (DAG).
+
+### RDD are represented as:
+
+- **partitions**, atomic pieces of dataset
+- **dependencies**, models relationship between this RDD and its partitions and with the RDD it was derived from
+- **a function** for computing the dataset based on its parent RDDs
+- **metadata** about its partitioning schema and data replacement
+ 
