@@ -263,5 +263,5 @@ Computations on RDD are represented as lineage graph (DAG).
  
 ### Two kinds of dependencies:
 
-- **Narrow dependencies**, each partition of the parent RDD is used by at most one partition of the child RDD
-- **Wide dependencies**, each partition of the parent RDD may be depended on by multiple child partitions
+- **Narrow dependencies**, each partition of the parent RDD is used by at most one partition of the child RDD. It's fast, no shuffle necessary.
+- **Wide dependencies**, each partition of the parent RDD may be depended on by multiple child partitions. It's slow, requires all or some data to be shuffled over the network.
