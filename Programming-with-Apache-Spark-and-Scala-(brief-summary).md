@@ -269,3 +269,10 @@ Computations on RDD are represented as lineage graph (DAG).
 ### Lineages and Fault tolerance
 
 Lingeages graphs are the key to fault tolerance in Spark.
+
+Some ideas from **functional programming** used in Spark:
+- RDDs are immutable
+- using higher-order functions: map, filter, reduce
+- a function for computing the dataset based on its parent RDDs also is a part of an RDD's representation
+
+**It allows to recover from failures by recomputing lost partitions from lineage graphs.**
