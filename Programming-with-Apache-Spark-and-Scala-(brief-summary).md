@@ -261,3 +261,7 @@ Computations on RDD are represented as lineage graph (DAG).
 - **a function** for computing the dataset based on its parent RDDs
 - **metadata** about its partitioning schema and data replacement
  
+### Two kinds of dependencies:
+
+- **Narrow dependencies**, each partition of the parent RDD is used by at most one partition of the child RDD
+- **Wide dependencies**, each partition of the parent RDD may be depended on by multiple child partitions
