@@ -291,3 +291,7 @@ Examples:
 - **Unstructured:** log files, images
 
 Spark and regular RDDs don't know anything about the schema of the data it's dealing with.
+
+The same can be said about computations.
+
+Not much structured data are difficult to aggressively optimization.
