@@ -290,4 +290,4 @@ Examples:
 - **Semi-structured:** JSON, XML (self-describing)
 - **Unstructured:** log files, images
 
-
+Spark and regular RDDs don't know anything about the schema of the data it's dealing with.
