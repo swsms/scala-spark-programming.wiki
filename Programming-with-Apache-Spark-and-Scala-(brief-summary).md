@@ -286,8 +286,8 @@ All data isn't equal, structually. It falls on a spectrum from unstructured to s
 **Unstructured**------------------**Semi-structured**------------------**Structured**
 
 Examples:
--**Structured:**a table in a database
--**Semi-structured:**JSON, XML
--**Unstructured:**log files, images
+- **Structured:**a table in a database
+- **Semi-structured:**JSON, XML
+- **Unstructured:**log files, images
 
 
