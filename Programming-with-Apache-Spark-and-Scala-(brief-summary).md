@@ -280,3 +280,7 @@ Some ideas from **functional programming** used in Spark:
 ## Structured vs Unstructured data
 
 Given a bit of extra structural information, Spark can do optimization for you.
+
+All data isn't equal, structually. It falls on a spectrum from unstructured to structured.
+
+**Unstructured**------------------**Semi-structured**------------------**Structured**
