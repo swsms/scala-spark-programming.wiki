@@ -277,4 +277,4 @@ Some ideas from **functional programming** used in Spark:
 
 **It allows to recover from failures by recomputing lost partitions from lineage graphs.**
 
-**Structured vs Unstructured data
+## Structured vs Unstructured data
