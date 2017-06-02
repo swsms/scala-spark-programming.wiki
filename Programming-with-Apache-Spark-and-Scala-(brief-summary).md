@@ -276,3 +276,5 @@ Some ideas from **functional programming** used in Spark:
 - a function for computing the dataset based on its parent RDDs also is a part of an RDD's representation
 
 **It allows to recover from failures by recomputing lost partitions from lineage graphs.**
+
+**Structured vs Unstructured data
